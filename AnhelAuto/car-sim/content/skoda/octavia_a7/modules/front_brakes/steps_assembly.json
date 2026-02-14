@@ -1,0 +1,23 @@
+{
+  "module_id": "front_brakes",
+  "steps": [
+    {
+      "id": "step_1",
+      "part_id": "brake_disc_fl",
+      "action": "install",
+      "description": "Install front left brake disc"
+    },
+    {
+      "id": "step_2",
+      "part_id": "caliper_fl",
+      "action": "install",
+      "description": "Install front left caliper"
+    },
+    {
+      "id": "step_3",
+      "part_id": "wheel_fl",
+      "action": "install",
+      "description": "Install front left wheel"
+    }
+  ]
+}

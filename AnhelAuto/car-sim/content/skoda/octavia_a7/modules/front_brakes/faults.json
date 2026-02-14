@@ -1,0 +1,10 @@
+{
+  "module_id": "front_brakes",
+  "faults": [
+    {
+      "id": "fault_1",
+      "part_id": "brake_disc_fl",
+      "description": "Brake disc thickness below limit"
+    }
+  ]
+}
