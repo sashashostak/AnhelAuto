@@ -1,0 +1,8 @@
+{
+  "module_id": "front_brakes",
+  "parts": [
+    { "id": "wheel_fl", "name": "Front Left Wheel" },
+    { "id": "caliper_fl", "name": "Front Left Caliper" },
+    { "id": "brake_disc_fl", "name": "Front Left Brake Disc" }
+  ]
+}
